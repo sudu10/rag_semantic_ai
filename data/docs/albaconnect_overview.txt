@@ -1,0 +1,36 @@
+ALBACONNECT Wholesale Lending Overview
+======================================
+
+ALBACONNECT is a leading wholesale lending platform that connects mortgage brokers
+with institutional lenders. The platform facilitates the origination, underwriting,
+and funding of residential and commercial mortgage loans.
+
+Key Features
+------------
+- Real-time loan pricing and rate sheets
+- Automated underwriting system (AUS) integration
+- Document management and e-signature workflows
+- Compliance monitoring and reporting
+- Broker portal with pipeline tracking
+
+Loan Products
+-------------
+ALBACONNECT offers a full suite of loan products including conventional conforming
+loans, jumbo loans, FHA and VA government loans, USDA rural development loans,
+and non-QM alternative documentation loans.
+
+The underwriting guidelines follow Fannie Mae and Freddie Mac standards for
+conforming products, with proprietary overlays for portfolio products.
+
+Technology Stack
+----------------
+The platform is built on a microservices architecture using Python and FastAPI
+for the backend services. Data is stored in PostgreSQL for transactional records
+and Elasticsearch for document search. Machine learning models are deployed via
+MLflow for risk scoring and fraud detection.
+
+Compliance
+----------
+All loan originations must comply with RESPA, TILA, ECOA, and the Fair Housing Act.
+The compliance engine checks each loan file against 200+ rules before submission.
+Suspicious activity is flagged for manual review by the compliance team.
